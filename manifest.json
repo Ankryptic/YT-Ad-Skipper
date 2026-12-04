@@ -3,7 +3,7 @@
     "name": "YouTube Ad Skipper",
     "version": "1.1",
     "description": "Automatically skips YouTube ads with an on/off toggle.",
-    "permission": ["storage"],
+    "permissions": ["storage"],
     "action": {
         "default_popup": "popup.html"
     },
