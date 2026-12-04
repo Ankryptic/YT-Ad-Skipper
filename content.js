@@ -14,3 +14,6 @@ function skipAd() {
         }
     });
 }
+
+// Checks for every 500 milliseconds
+setInterval(skipAd, 500);
